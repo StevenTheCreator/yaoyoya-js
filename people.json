@@ -1,0 +1,17 @@
+[{
+    "name": "Bob Esponja",
+    "age": 30,
+    "isEmployed": true
+},{
+    "name": "Patricio",
+    "age": 34,
+    "isEmployed": false
+},{
+    "name": "Calamardo",
+    "age": 50,
+    "isEmployed": true
+},{
+    "name": "Arenita",
+    "age": 27,
+    "isEmployed": true
+}]

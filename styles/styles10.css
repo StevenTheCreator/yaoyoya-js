@@ -1,0 +1,30 @@
+#myH1{
+    font-size: 4rem;
+}
+.myBtns{ /*Nodelist de botones */
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+}
+#myBtn{
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+}
+.enabled{ /*creamos clase CSS, la aplicaremos al button usando JS. If an element is 
+    enabled let:  */
+    background-color: hsl(39, 100%, 50%);
+    color: white;
+}
+.hover{ 
+    box-shadow: 0 0 10px purple;
+    font-weight: bold;
+}
+.disabled{
+    background-color: hsl(0, 0%, 50%);
+    color: white;
+}

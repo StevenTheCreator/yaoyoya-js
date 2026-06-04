@@ -1,0 +1,36 @@
+.slider{
+    position: relative;
+    width: 100px;
+    margin: auto;
+   /* overflow: hidden; hace que lo q se pase del div se oculte*/
+}
+.slider img{
+    width: 150px;
+    display: none;
+}
+img.displaySlide{
+    display: block;
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+.slider button{
+    position: absolute;
+    top: 100%;
+    transform: translateY(-50%);
+    font-size: 1rem;
+    padding: 5px 10px;
+    background-color: hsl(0, 100%, 50%);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.previous{
+    left: 0;
+}
+.next{
+    right: 0;
+}
+@keyframes fade{
+    from {opacity: .5}
+    to {opacity: .1}
+}

@@ -1,0 +1,33 @@
+body{
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 0%;
+
+}
+
+#box{
+    text-align: center;
+    padding: auto;
+    margin-left: 0px;
+    width: auto;
+    border: 2px greenyellow solid;
+    background-color: blueviolet;
+}
+
+h1{
+    font-size: 3.0em;
+    color: blue;
+    font-weight: bold;
+}
+h2{
+    font-size: 1.6em;
+    font-weight: bold;
+}
+#p{
+    font-weight: bold;
+    font-size: 1.0em;
+    color: hsl(0, 70%, 21%);
+}
+#Lista{
+    color: crimson;
+}

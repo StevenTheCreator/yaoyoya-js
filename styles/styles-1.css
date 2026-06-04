@@ -1,0 +1,33 @@
+#contenedor{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+button{
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 15px;
+    background-color: hsl(4, 85%, 56%) ;
+    cursor: pointer;
+}
+input{
+    font-size: 1.5rem;
+    font-weight: bold;
+    width: 150px;
+    text-align: center;
+}
+label{
+    margin-right: 15px;
+    color:hsl(9, 80%, 52%);
+}
+
+button:hover{
+    color: hsl(0, 100%, 14%);
+    background-color: tomato;
+}
+#diceResult{
+    margin-bottom: 15px;
+}

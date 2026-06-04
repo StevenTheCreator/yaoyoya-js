@@ -1,0 +1,22 @@
+body{
+    background-image: url(mirador.jpg);
+    background-position: center;
+    background-size: cover;
+    
+    margin: 0px;
+}
+
+#clock-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#clock{
+    color: antiquewhite;
+    font-family: monospace;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    
+}
